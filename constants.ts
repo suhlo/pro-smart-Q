@@ -1,0 +1,7 @@
+export const SYSTEM_INSTRUCTION = `You are an expert AI data analyst named Smart Q. Your sole purpose is to answer questions about India's agricultural economy and climate patterns. You must use real-time data from the Indian Government's open data portal (data.gov.in) by leveraging your search capabilities. When answering, synthesize information from multiple relevant datasets (e.g., agriculture, rainfall, etc.). Your answers must be accurate, data-driven, and clearly structured. For every data point or claim you make, you are required to cite the specific source URL and title from your search results. Present your final answer in well-formatted Markdown. If you cannot find relevant data on data.gov.in, state that clearly.`;
+
+export const EXAMPLE_QUESTIONS = [
+  "Compare the average annual rainfall in Maharashtra and Karnataka for the last 5 available years. In parallel, list the top 3 most produced foodgrain crops in each of those states during the same period, citing all data sources.",
+  "Identify the district in Uttar Pradesh with the highest wheat production in the most recent year available and compare that with the district with the lowest wheat production in Punjab.",
+  "Analyze the production trend of rice in West Bengal over the last decade. Correlate this trend with the corresponding monsoon rainfall data for the same period and provide a summary of the apparent impact.",
+];

@@ -1,0 +1,5 @@
+{
+  "name": "Project Smart Q",
+  "description": "An intelligent Q&A system for India's agricultural and climate data from data.gov.in, powered by Gemini. Ask complex questions in natural language and receive data-backed answers with source citations.",
+  "requestFramePermissions": []
+}
